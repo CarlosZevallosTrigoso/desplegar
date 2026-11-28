@@ -1,5 +1,6 @@
+<!-- Abre en una pestaña nueva todos los enlaces que salen de desplegar.info.
+     El tema comprime el HTML en una sola línea: no usar comentarios // dentro del script. -->
 <script>
-  // Abre en una pestaña nueva todos los enlaces que salen de desplegar.info.
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll("a[href]").forEach(function (a) {
       if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
