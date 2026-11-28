@@ -1,0 +1,11 @@
+<script>
+  // Abre en una pestaña nueva todos los enlaces que salen de desplegar.info.
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
+    });
+  });
+</script>
