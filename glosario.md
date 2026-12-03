@@ -1,7 +1,8 @@
 ---
 title: Glosario
 layout: page
-parent: Convocatorias pasadas
+parent: "2024"
+grand_parent: Convocatorias pasadas
 nav_order: 4
 ---
 
