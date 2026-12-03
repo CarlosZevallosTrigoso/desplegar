@@ -14,7 +14,7 @@ Ale Sotelo (elle). Trabajadore de las artes y dirigente del Sindicato del Ocio. 
 **Contacto:** [al.sotelo.guadalupe@gmail.com](mailto:al.sotelo.guadalupe@gmail.com)<br />
 **IG:** [@transbellake](https://www.instagram.com/transbellake/){: target="_blank" }
 
-### Alex Caballero Díaz {#alex-caballero-diaz}
+### Alex Caballero {#alex-caballero-diaz}
 
 Conceptualmente enmarco mi trabajo dentro de preocupaciones identitarias en lo LGTBIQ+, buscando aportar a la historicidad local de lo queer. Como sujeto queer, a lo largo de mi vida he experimentado el rechazo ocasionado por la sociedad conservadora en la que vivimos. Estas experiencias me llenaron de miedos, provocaron cierto auto castigo y una serie de regulaciones a mi identidad provenientes desde fuera y desde dentro. Una identidad que siempre he cuestionado y que ha encontrado liberación al conectarme con otras personas. Conexiones que me han permitido construir mi identidad fuera de los patrones binarios y hegemónicos y que han influenciado en mi práctica artística.
 
@@ -35,7 +35,7 @@ Recurro a lo fantástico como medio para explorar formas de historiar la diferen
 **Contacto:** [andigarcia.ro@gmail.com](mailto:andigarcia.ro@gmail.com)<br />
 **IG:** [@andigar\_\_](https://www.instagram.com/andigar__/){: target="_blank" }
 
-### Angela Torrejón {#angela-torrejon}
+### Ángela Torrejón {#angela-torrejon}
 
 (Lima, 1994) Es artista visual y maestranda en Conservación y Restauración en la Universidad Nacional de San Martín de Buenos Aires. Su práctica artística e investigativa se orienta hacia los textiles, desde la comprensión de su manufactura hasta su uso metafórico. Le interesa profundizar en la corporalidad, la ensoñación y las identidades lésbicas desde una mirada sensible y crítica. Siente, estudia y trabaja en Buenos Aires, Argentina.
 
@@ -43,14 +43,14 @@ Recurro a lo fantástico como medio para explorar formas de historiar la diferen
 **IG:** [@angelatorrejon\_](https://www.instagram.com/angelatorrejon_/){: target="_blank" }<br />
 **Web:** [https://drive.google.com/file/d/19oyn5bczNq4CsZXYde1C9PfeQfJcrOeq/view?usp=sharing](https://drive.google.com/file/d/19oyn5bczNq4CsZXYde1C9PfeQfJcrOeq/view?usp=sharing){: target="_blank" }
 
-### Cristobal del Solar {#cristobal-del-solar}
+### Cristóbal del Solar {#cristobal-del-solar}
 
 Mi trabajo gira en torno a cómo el cuerpx se ve transformado por la experiencia del lenguaje. Más específicamente cómo la humanidad, a través de sus idearios de orden, sanidad y limpieza; condiciona al cuerpo vivo en todas sus dimensiones. Con la intención de subvertir los idearios de orden mencionados anteriormente, he realizado una serie de intervenciones y performances en Lima y sus alrededores. Estas mismas plantean situaciones que evidencian cómo la relación que tenemos con nuestro propio cuerpo y el mundo natural, se encuentra llena de fricciones.
 
 **Contacto:** [cristobaldelsolar@gmail.com](mailto:cristobaldelsolar@gmail.com)<br />
 **IG:** [@cringestobal](https://www.instagram.com/cringestobal/){: target="_blank" }
 
-### Diego Orihuela Ibañez {#diego-orihuela-ibanez}
+### Diego Orihuela Ibáñez {#diego-orihuela-ibanez}
 
 Artista e investigador peruano, residente en Lima, Perú. Bachiller y Licenciado en Artes con mención en Pintura en la Pontificia Universidad Católica del Perú (PUCP), Master CCC (Critical Curatorial Cybermedia) y ganador del Premio de Excelencia otorgado por la Haute École d’Art et Design (HEAD) en Ginebra, Suiza; y Doctor en Estudios Latinoamericanos por la Universidad Cergy-Paris en Paris, Francia. Interesado en la investigación de temas de ecología y tecnología desde un enfoque decolonial, queer y feminista a través del arte y la ficción.
 
@@ -75,7 +75,7 @@ De otro lado, la factura precaria de mi trabajos permite producir sentido fuera 
 **IG:** [@isaacernestorv](https://www.instagram.com/isaacernestorv/){: target="_blank" }<br />
 **Web:** [https://www.isaacernesto.com](https://www.isaacernesto.com){: target="_blank" }
 
-### Johanna Saavedra {#johanna-saavedra}
+### Johanna Saavedra Medina {#johanna-saavedra}
 
 Licenciada en Literatura por la UNFV. Sus fuentes de exploración artística han sido la escritura y la música. Mediante ellas (re)pensar, (re)interpretar y (re)crear el paradigma de realidad desde perspectivas críticas la han llevado a seguir estudios especializados y a participar en variados proyectos literarios, editoriales y culturales. Entre ellos destacan la coordinación de “Voces disruptivas: narradoras peruanas de lo insólito del siglo XX al XXI”, proyecto ganador en 2023 de los estímulos económicos del Mincul, asimismo, la coordinación del I Seminario Internacional: Narradoras de lo Insólito en América Latina (2023) en Casa de la Literatura Peruana y la coedición de la publicación Escritoras peruanas de lo insólito. Antología de cuentos: siglos XX-XXI (2023) en la misma institución.
 
@@ -97,7 +97,7 @@ Juan Diego Tobalina (Lima, 1982) es artista visual y sonoro licenciado por la Fa
 **IG:** [@juandiego\_tobalina](https://www.instagram.com/juandiego_tobalina/){: target="_blank" }<br />
 **Web:** [https://www.juandiegotobalina.com](https://www.juandiegotobalina.com){: target="_blank" }
 
-### Julio Lugon Santos {#julio-lugon-santos}
+### Julio Lugón Santos {#julio-lugon-santos}
 
 El trabajo de Julio Lugon se centra en el arte sonoro y conceptual. Incluye instalación, performance, electrónica, traducción de bio-datos y música experimental. Uno de sus enfoques es la inclusión de seres no humanos (como las plantas) y la interacción de los procesos tecnológicos en la producción de conocimiento. Sus proyectos actuales abordan temas de la filosofía contemporánea y los retos derivados de las preocupaciones sociales y medioambientales. Tiene un máster en Sound Studies de la UdK en Berlín y fue galardonado con el primer premio Sonotopia 2019 en Bonn. Sus trabajos se han presentado en Europa, Sudamérica y Asia. Opera bajo el seudónimo de Pira Lemú como músico experimental y es conductor del programa online Radio Jurassic Park.
 
@@ -160,7 +160,7 @@ Entre sus exposiciones individuales están ´Unbekannte Pflanze / Planta descono
 **Contacto:** [baueralph@gmail.com](mailto:baueralph@gmail.com)<br />
 **IG:** [@baueralphbaueralph](https://www.instagram.com/baueralphbaueralph/){: target="_blank" }
 
-### Richard Arevalo {#richard-arevalo}
+### Richard Arévalo {#richard-arevalo}
 
 Mi obra se desarrolla en torno al plano contextual - conceptual, partiendo de allí, la materia y el lenguaje transmutan, propiciando multiplicidad de significancias... que se ajustan a hechos históricos y de incidencia durante periodos de tiempo. La identidad como elemento principal de mi obra, lleva a cuestionarnos qué lugar ocupamos en el espacio donde nos encontramos. Como país multifacético es propicio generar la investigación pluricultural para cohesionar y desde el conocimiento reconocer de dónde venimos.
 

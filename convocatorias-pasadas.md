@@ -8,4 +8,4 @@ has_toc: false
 
 ## **Convocatorias pasadas**
 
-- [_desplegar_ 2024 - cuerpo am/pm](/2024.html)
+- [\_desplegar 2024 - cuerpo am/pm](/2024.html)
